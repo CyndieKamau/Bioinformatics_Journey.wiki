@@ -1,0 +1,2 @@
+# What is the function of DNA?
+DNA can be likened to a computer program,which gives instructions to the computer for it to run. Cells obtain instructions on their functions from the DNA. Therefore the function of DNA is to store all the genetic info that an organism needs in order to develop, function and reproduce. It acts as a biological manual. It also transmits these characteristics from parents to offspring, resulting to heredity.   
